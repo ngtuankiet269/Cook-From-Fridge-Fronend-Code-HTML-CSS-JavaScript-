@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cook from fridge</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <style>
+      .img-logo1 {
+        width: 70px;
+        height: 80px;
+      }
+      .leftside {
+        position: fixed;
+        border-right: 5px solid rgb(206, 206, 206);
+        width: 310px;
+        height: 1000px;
+      }
+      .leftside h2 {
+        display: flex;
+        align-items: center;
+      }
+      .img-hoaqua {
+        position: fixed;
+        left: 0px;
+        bottom: 0px;
+      }
+      .update i,
+      .like i,
+      .history i,
+      .recipe i,
+      .setting i {
+        font-size: 40px;
+      }
+
+      .find {
+        margin-left: 10px;
+        background-color: white;
+        border: none;
+        font-size: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        color: orange;
+      }
+      .find:hover {
+        color: orange;
+        transform: scale(1.1);
+      }
+      .update,
+      .like,
+      .history,
+      .recipe,
+      .setting {
+        background-color: white;
+        border: none;
+        font-size: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        color: rgb(4, 4, 4);
+      }
+      .update:hover,
+      .like:hover,
+      .history:hover,
+      .recipe:hover,
+      .setting:hover {
+        color: orange;
+        transform: scale(1.1);
+      }
+
+      .maintitle {
+        position: fixed;
+        left: 750px;
+        top: 200px;
+      }
+      .img-logo {
+        width: 120px;
+      }
+      .title {
+        display: flex;
+        align-items: center;
+      }
+      .logout {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        border: none;
+        background-color: rgb(255, 166, 0);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 20px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+      .logout:hover {
+        transform: scale(1.1);
+      }
+      .search i {
+        font-size: 30px;
+        margin-right: 10px;
+      }
+      .search input {
+        font-size: 20px;
+        width: 400px;
+      }
+      .search button {
+        background-color: orange;
+        border-radius: 8px;
+        font-size: 21px;
+        color: white;
+        padding: 4px 10px;
+        margin-left: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+        border: none;
+      }
+      .search button:hover {
+        transform: scale(1.1);
+      }
+      .uf {
+        position: relative;
+        left: 38px;
+        top: 10px;
+      }
+      .ud,
+      .fl,
+      .ht,
+      .rc {
+        background-color: orange;
+        font-weight: bold;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-size: 20px;
+      }
+      .ud {
+        width: 170px;
+        height: 50px;
+      }
+      .fl {
+        margin-left: 45px;
+        width: 180px;
+        height: 50px;
+      }
+      .ht {
+        width: 170px;
+        height: 50px;
+        margin-top: 20px;
+      }
+      .rc {
+        width: 200px;
+        height: 50px;
+        margin-left: 47px;
+      }
+      .ud:hover,
+      .fl:hover,
+      .ht:hover,
+      .rc:hover {
+        transform: scale(1.1);
+      }
+    </style>
+  </head>
+
+  <body>
+    <aside class="leftside">
+      <h2>
+        <img
+          src="img/okthoi-removebg-preview.png"
+          alt="logo"
+          class="img-logo1"
+        />Cook from fridge
+      </h2>
+      <button class="find"><i class="bi bi-search"></i> Tìm kiếm</button><br />
+      <a href="trangchu2.html"><button class="update"><i class="bi bi-dot"></i> Cập nhật tủ lạnh</button
+      ></a><br />
+      <button class="like"><i class="bi bi-dot"></i> Món ăn yêu thích</button>
+      <a href="lichsunauan.html"><button class="history"><i class="bi bi-dot"></i> Lịch sử nấu ăn</button></a>
+      <a href="congthuccanhan.html"><button class="recipe"><i class="bi bi-dot"></i> Công thức cá nhân</button></a>
+      <img
+        src="img/z7114648543119_d768a35093afb721734be4922d68d79e.jpg"
+        alt="hoaqua"
+        class="img-hoaqua"
+      />
+
+      <a href="caidattaikhoan.html"><button class="setting"><i class="bi bi-dot"></i> Cài đặt tài khoản</button></a>
+    </aside>
+
+    <main class="maintitle">
+      <div class="title">
+        <img
+          src="img/okthoi-removebg-preview.png"
+          alt="logo"
+          class="img-logo"
+        />
+        <h1 class="title1"><i>Cook from fridge</i></h1>
+      </div>
+
+      <div class="search">
+        <i class="bi bi-search"></i>
+        <input type="text" placeholder="Tìm kiếm món ăn" />
+        <button>Tìm kiếm</button>
+      </div>
+
+      <a href="manhinh1.html"><button class="logout">
+        <i class="bi bi-box-arrow-right"></i> Đăng xuất
+      </button></a>
+
+      <div class="uf">
+        <a href="trangchu2.html"><button class="ud">Cập nhật tủ lạnh</button></a>
+        <button class="fl">Món ăn yêu thích</button><br />
+        <a href="lichsunauan.html"><button class="ht">Lịch sử nấu ăn</button></a>
+        <a href="congthuccanhan.html"><button class="rc">Công thức cá nhân</button></a>
+      </div>
+    </main>
+  </body>
+</html>

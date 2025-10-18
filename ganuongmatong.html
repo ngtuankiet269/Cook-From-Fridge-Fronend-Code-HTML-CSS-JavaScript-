@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cook from fridge</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <style>
+      .img-logo1 {
+        width: 70px;
+        height: 80px;
+      }
+      .leftside {
+        position: fixed;
+        border-right: 5px solid rgb(206, 206, 206);
+        width: 310px;
+        height: 1000px;
+      }
+      .leftside h2 {
+        display: flex;
+        align-items: center;
+      }
+      .img-hoaqua {
+        position: fixed;
+        left: 0px;
+        bottom: 0px;
+      }
+      .update i,
+      .like i,
+      .history i,
+      .recipe i,
+      .setting i {
+        font-size: 40px;
+      }
+
+      .find {
+        margin-left: 10px;
+        background-color: white;
+        border: none;
+        font-size: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        color: orange;
+      }
+      .find:hover {
+        color: orange;
+        transform: scale(1.1);
+      }
+      .update {
+        background-color: white;
+        border: none;
+        font-size: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        color: orange;
+      }
+      .update:hover {
+        color: orange;
+        transform: scale(1.1);
+      }
+      .like {
+        background-color: white;
+        border: none;
+        font-size: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .like:hover {
+        color: orange;
+        transform: scale(1.1);
+      }
+      .history {
+        background-color: white;
+        border: none;
+        font-size: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        color: rgb(4, 4, 4);
+      }
+      .history:hover {
+        color: orange;
+        transform: scale(1.1);
+      }
+      .recipe {
+        background-color: white;
+        border: none;
+        font-size: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        color: rgb(4, 4, 4);
+      }
+      .recipe:hover {
+        color: orange;
+        transform: scale(1.1);
+      }
+      .setting {
+        background-color: white;
+        border: none;
+        font-size: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        color: rgb(4, 4, 4);
+        position: relative;
+      }
+      .setting:hover {
+        color: orange;
+        transform: scale(1.1);
+      }
+      .mainside {
+        position: fixed;
+        left: 400px;
+      }
+      .img-ga {
+        height: 400px;
+      }
+      .hihi {
+        display: flex;
+        width: 1000px;
+      }
+      .hihi h2,
+      .hihi h3 {
+        display: block;
+        text-align: center;
+      }
+      .hihi h2 {
+        color: orange;
+      }
+      .haha h3 {
+        color: orange;
+      }
+      .haha p {
+        line-height: 0.8;
+      }
+      .img-mudaubep {
+        position: fixed;
+        left: 800px;
+        width: 100px;
+        bottom: 150px;
+      }
+      .img-khung {
+        position: fixed;
+        width: 330px;
+        bottom: 100px;
+      }
+      .khungvien {
+        position: fixed;
+        left: 965px;
+      }
+      .khungchu {
+        position: fixed;
+        left: 990px;
+        bottom: 330px;
+        width: 300px;
+      }
+      .img-dao {
+        position: fixed;
+        left: 1300px;
+        width: 150px;
+        bottom: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <aside class="leftside">
+      <h2>
+        <img
+          src="img/okthoi-removebg-preview.png"
+          alt="logo"
+          class="img-logo1"
+        />Cook from fridge
+      </h2>
+      <a href="trangchu.html"><button class="find"><i class="bi bi-search"></i>Tìm kiếm</button><br /></a>
+      <a href="trangchu2.html"><button class="update"><i class="bi bi-dot"></i>Cập nhật tủ lạnh</button
+      ><br /></a>
+      <button class="like"><i class="bi bi-dot"></i>Món ăn yêu thích</button>
+      <a href="lichsunauan.html"><button class="history"><i class="bi bi-dot"></i>Lịch sử nấu ăn</button></a>
+      <a href="caidattaikhoan.html"><button class="recipe"><i class="bi bi-dot"></i>Công thức cá nhân</button></a>
+      <img
+        src="img/z7114648543119_d768a35093afb721734be4922d68d79e.jpg"
+        alt="hoaqua"
+        class="img-hoaqua"
+      />
+      <button class="setting">
+        <i class="bi bi-dot"></i>Cài đặt tài khoản
+      </button>
+    </aside>
+
+    <main class="mainside">
+      <div class="hihi">
+        <img src="img/ga1.jpg" alt="ga" class="img-ga" />
+        <div>
+          <h2>Thịt gà nướng mật ong</h2>
+          <h3>
+            Thịt gà được ướp đậm đà với mật ong, nướng chín vàng óng, mềm ngọt
+            và thơm dịu hương mật ong quyện khói.
+          </h3>
+        </div>
+      </div>
+
+      <div class="haha">
+        <div class="khungvien">
+          <img src="img/khung.jpg" alt="khung" class="img-khung" />
+          <div class="khungchu">
+            <h2>Công thức thực hiện</h2>
+            <h4>
+              1. Thịt gà (đùi hoặc cánh) ướp với tỏi, gừng, nước mắm, mật ong và
+              chút bột ớt.
+            </h4>
+            <h4>
+              2. Cho gà vào lò nướng ở 180°C. Trong quá trình nướng, thỉnh
+              thoảng phết nước sốt ướp lên gà.
+            </h4>
+            <h4>3. Nướng đến khi gà vàng đều và chín tới.</h4>
+          </div>
+        </div>
+
+        <img src="img/mudaubep.jpg" alt="mudaubep" class="img-mudaubep" />
+        <img src="img/dao.jpg" alt="dao" class="img-dao" />
+
+        <h3><b>Nguyên liệu chính</b></h3>
+        <p>Thịt gà: 800g</p>
+        <p>Nước mắm: 15ml</p>
+        <p>Tỏi: 1 củ</p>
+        <p>Mật ong: 50ml</p>
+        <p>Gừng: 0,5 củ</p>
+        <p>Bột ớt: 3 gram</p>
+
+        <h3><b>Thời gian</b></h3>
+        <p>Chuẩn bị: 15 phút</p>
+        <p>Nấu: 45 phút</p>
+      </div>
+    </main>
+  </body>
+</html>

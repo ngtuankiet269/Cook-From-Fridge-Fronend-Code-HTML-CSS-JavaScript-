@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quên mật khẩu</title>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        background-color: #ffe3c4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .container {
+        background-color: #f5efce;
+        border-radius: 40px;
+        padding: 50px 60px;
+        width: 420px;
+        text-align: center;
+        border: 2px solid #f09366;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    .container h1 {
+        color: #f47b35;
+        font-size: 32px;
+        font-weight: bold;
+        margin-bottom: 35px;
+    }
+
+    .input-box {
+        display: flex;
+        align-items: center;
+        border: 2px solid #f47b35;
+        border-radius: 10px;
+        padding: 10px 15px;
+        background-color: white;
+        margin-bottom: 25px;
+    }
+
+    .input-box i {
+        font-size: 20px;
+        color: #f47b35;
+        margin-right: 10px;
+    }
+
+    .input-box input {
+        border: none;
+        outline: none;
+        width: 100%;
+        font-size: 16px;
+        color: #333;
+    }
+
+    .input-box input::placeholder {
+        color: #999;
+    }
+
+    .btn {
+        background-color: #f47b35;
+        border: none;
+        color: white;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 10px;
+        padding: 12px 0;
+        width: 100%;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background-color: #e86a24;
+    }
+
+    .popup {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(0);
+        background-color: white;
+        color: #333;
+        padding: 25px 40px;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        border: 2px solid #f47b35;
+        opacity: 0;
+        transition: all 0.3s ease;
+        z-index: 10;
+    }
+
+    .popup.show {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+
+    @media (max-width: 768px) {
+        .container {
+            width: 90%;
+            padding: 40px 30px;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Quên mật khẩu</h1>
+
+        <div class="input-box">
+            <i>✉️</i>
+            <input type="email" id="email" placeholder="Nhập email đã đăng ký">
+        </div>
+
+        <div class="input-box">
+            <i>🔒</i>
+            <input type="password" id="newPassword" placeholder="Nhập mật khẩu mới (≤ 8 ký tự)">
+        </div>
+
+        <button class="btn" onclick="resetPassword()">Đặt lại mật khẩu</button>
+    </div>
+
+    <div class="popup" id="popup">Cập nhật mật khẩu thành công!</div>
+
+    <script>
+        function resetPassword() {
+            const email = document.getElementById("email").value.trim();
+            const newPassword = document.getElementById("newPassword").value.trim();
+
+            if (email === "" || newPassword === "") {
+                alert("Vui lòng nhập đầy đủ thông tin!");
+                return;
+            }
+
+            // === Kiểm tra mật khẩu không quá 8 ký tự ===
+            if (newPassword.length < 8) {
+                alert("Mật khẩu không được quá 8 ký tự!");
+                return;
+            }
+
+            // === Không cho phép ký tự đặc biệt ===
+            const specialCharPattern = /[^a-zA-Z0-9]/;
+            if (specialCharPattern.test(newPassword)) {
+                alert("Mật khẩu không được chứa ký tự đặc biệt!");
+                return;
+            }
+
+            // === Lấy dữ liệu người dùng ===
+            let users = JSON.parse(localStorage.getItem("users")) || [];
+            const userIndex = users.findIndex(user => user.email === email);
+
+            if (userIndex === -1) {
+                alert("Không tìm thấy tài khoản với email này!");
+                return;
+            }
+
+            // === Cập nhật mật khẩu mới ===
+            users[userIndex].password = newPassword;
+            localStorage.setItem("users", JSON.stringify(users));
+
+            // === Hiển thị popup xác nhận ===
+            const popup = document.getElementById("popup");
+            popup.classList.add("show");
+
+            setTimeout(() => {
+                popup.classList.remove("show");
+                window.location.href = "dangnhap.html";
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

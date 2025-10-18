@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cook from fridge</title>
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    background-color: #fff;
+}
+
+/* ----- SIDEBAR ----- */
+.sidebar {
+    width: 275px;
+    background-color: #ffffff;
+    border-right: 5px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0px 0;
+}
+
+/* Sidebar header gồm logo + chữ */
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 10px;
+
+}
+
+.sidebar-header img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sidebar-header h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+    margin-top: 20px;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 30px;
+}
+
+.menu-item {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.menu-item::before {
+    content: "•";
+    margin-right: 10px;
+    font-size: 22px;
+    color: black;
+}
+
+.menu-item:hover {
+    color: #e86b13;
+}
+
+/* Hình ảnh dưới sidebar */
+.footer-img {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-bottom: 0px;
+    margin-top: 255px;
+    padding: 0px;
+}
+
+.footer-img img {
+    width: 270px;
+    height: 75px;
+}
+
+/* ----- MAIN CONTENT ----- */
+.main {
+    flex: 1;
+    padding: 40px 50px;
+}
+
+/* Header (logo + chữ ngang hàng) */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+   
+    gap: 10px;
+}
+
+.header img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+}
+
+/* Danh sách nguyên liệu sắp hết hạn */
+h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.ingredients {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 70%;
+}
+
+.ingredient {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 12px 20px;
+    transition: 0.2s;
+}
+
+.ingredient:hover {
+    background-color: #fff7f1;
+}
+
+.ingredient-name {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.ingredient small {
+    color: #777;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-orange {
+    background-color: #e86b13;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-orange:hover {
+    background-color: #cf590a;
+}
+
+.btn-gray {
+    background-color: #e6e6e6;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-gray:hover {
+    background-color: #ccc;
+}
+
+/* ----- RIGHT PANEL ----- */
+.right-panel {
+    width: 400px;
+    border-left: 5px solid #ddd;
+    padding: 250px 25px;
+}
+
+.right-panel h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    padding: 0 0 30px 100px;
+}
+
+.right-panel input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.right-panel button {
+    width: 100%;
+    background-color: #e86b13;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.right-panel button:hover {
+    background-color: #cf590a;
+}
+</style>
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div>
+            <div class="sidebar-header">
+                <img src="img/logo.jpg" alt="Logo">
+                <h2>Cook from fridge</h2>
+            </div>
+
+            <div class="menu">
+                <div class="menu-item">Tìm kiếm</div>
+                <div class="menu-item">Cập nhật tủ lạnh</div>
+                <div class="menu-item">Món ăn yêu thích</div>
+                <div class="menu-item">Lịch sử nấu ăn</div>
+                <div class="menu-item">Công thức cá nhân</div>
+                <div class="menu-item">Cài đặt tài khoản</div>
+            </div>
+        </div>
+
+        <div class="footer-img">
+            <img src="img/raucu.jpg" alt="vegetables">
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+        <div class="header">
+            <img src="img/logo.jpg" alt="Logo nhỏ">
+            <h1>Cook from fridge</h1>
+        </div>
+
+        <h2>Nguyên liệu sắp hết hạn</h2>
+
+        <div class="ingredients">
+            <div class="ingredient">
+                <div>
+                    <div class="ingredient-name">Sữa tươi</div>
+                    <small>(Còn 2 ngày)</small>
+                </div>
+                <div class="buttons">
+                    <button class="btn-orange">Tìm công thức</button>
+                    <button class="btn-gray">Xóa</button>
+                </div>
+            </div>
+
+            <div class="ingredient">
+                <div>
+                    <div class="ingredient-name">Thịt gà</div>
+                    <small>(Còn 1 ngày)</small>
+                </div>
+                <div class="buttons">
+                    <button class="btn-orange">Tìm công thức</button>
+                    <button class="btn-gray">Xóa</button>
+                </div>
+            </div>
+
+            <div class="ingredient">
+                <div>
+                    <div class="ingredient-name">Rau cải</div>
+                    <small>(Còn 2 ngày)</small>
+                </div>
+                <div class="buttons">
+                    <button class="btn-orange">Tìm công thức</button>
+                    <button class="btn-gray">Xóa</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+</body>
+</html>

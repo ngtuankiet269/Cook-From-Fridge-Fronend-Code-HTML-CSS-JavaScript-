@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cook from fridge</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <style>
+      .img-logo1 {
+        width: 70px;
+        height: 80px;
+      }
+      .leftside {
+        position: fixed;
+        border-right: 5px solid rgb(206, 206, 206);
+        width: 310px;
+        height: 1000px;
+      }
+      .leftside h2 {
+        display: flex;
+        align-items: center;
+      }
+      .img-hoaqua {
+        position: fixed;
+        left: 0px;
+        bottom: 0px;
+      }
+      .update i,
+      .like i,
+      .history i,
+      .recipe i,
+      .setting i {
+        font-size: 40px;
+      }
+      .history {
+        color: orange;
+        background-color: white;
+        border: none;
+        font-size: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .find,
+      .update,
+      .like,
+      .recipe,
+      .setting {
+        background-color: white;
+        border: none;
+        font-size: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        color: rgb(4, 4, 4);
+      }
+      .find {
+        margin-left: 10px;
+        color: orange;
+      }
+      .find:hover,
+      .update:hover,
+      .like:hover,
+      .history:hover,
+      .recipe:hover,
+      .setting:hover {
+        color: orange;
+        transform: scale(1.1);
+      }
+
+      /* ✅ Xóa gạch chân và màu xanh của liên kết */
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .mainside {
+        position: fixed;
+        left: 400px;
+        width: 850px;
+        border-right: 5px solid rgb(206, 206, 206);
+        height: 1000px;
+      }
+      .menu1,
+      .menu2,
+      .menu3 {
+        display: flex;
+        width: 800px;
+        height: 200px;
+        cursor: pointer;
+        gap: 10px;
+      }
+      .menu1 h2,
+      .menu1 p,
+      .menu2 h2,
+      .menu2 p,
+      .menu3 h2,
+      .menu3 p {
+        display: block;
+        text-align: left;
+      }
+      .menu1 p,
+      .menu2 p,
+      .menu3 p {
+        font-size: 17px;
+      }
+      .img-ga {
+        width: 248px;
+      }
+      .img-ga1 {
+        width: 300px;
+      }
+      .img-ga2 {
+        width: 250px;
+      }
+      .heart1,
+      .heart2,
+      .heart3 {
+        position: fixed;
+        margin-left: 764px;
+        margin-top: 172px;
+        cursor: pointer;
+        border: none;
+        font-size: 20px;
+        transition: 0.3s;
+      }
+      .heart1:hover,
+      .heart2:hover,
+      .heart3:hover {
+        color: red;
+        transform: scale(1.1);
+      }
+      .rightside {
+        position: fixed;
+        display: block;
+        text-align: center;
+        left: 1290px;
+        top: 100px;
+      }
+      .replay1 {
+        background-color: orange;
+        width: 200px;
+        height: 50px;
+        font-size: 20px;
+        border: none;
+        font-weight: bold;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .replay1:hover {
+        transform: scale(1.1);
+      }
+      .time1 {
+        margin-top: 100px;
+      }
+      .time2 {
+        margin-top: 100px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <aside class="leftside">
+      <h2>
+        <img
+          src="img/okthoi-removebg-preview.png"
+          alt="logo"
+          class="img-logo1"
+        />Cook from fridge
+      </h2>
+      <a href="trangchu.html"><button class="find"><i class="bi bi-search"></i>Tìm kiếm</button><br /></a>
+      <a href="capnhattulanh.html"><button class="update"><i class="bi bi-dot"></i>Cập nhật tủ lạnh</button
+      ></a><br />
+      <button class="like"><i class="bi bi-dot"></i>Món ăn yêu thích</button>
+      <button class="history"><i class="bi bi-dot"></i>Lịch sử nấu ăn</button>
+      <a href="congthuccanhan.html"><button class="recipe"><i class="bi bi-dot"></i>Công thức cá nhân</button></a>
+      <img
+        src="img/z7114648543119_d768a35093afb721734be4922d68d79e.jpg"
+        alt="hoaqua"
+        class="img-hoaqua"
+      />
+      <a href="caidattaikhoan.html"><button class="setting">
+        <i class="bi bi-dot"></i>Cài đặt tài khoản
+      </button></a>
+    </aside>
+
+    <main class="mainside">
+      <h2>Đề xuất món ăn</h2>
+
+      <button class="heart1"><i class="bi bi-heart-fill"></i></button>
+      <a href="garanglachanh.html">
+        <button class="menu1">
+          <img src="img/ga.jpg" alt="ga" class="img-ga" />
+          <div>
+            <h2>Gà Rang Lá Chanh</h2>
+            <p>
+              Món gà thơm lừng, thịt gà rang vàng giòn, hòa quyện hương lá
+              chanh đặc trưng tạo vị mặn mà và hấp dẫn.
+            </p>
+            <p>Thời gian nấu: 20 phút.</p>
+          </div>
+        </button>
+      </a>
+
+      <button class="heart2"><i class="bi bi-heart-fill"></i></button>
+      <a href="ganuongmatong.html">
+        <button class="menu2">
+          <img src="img/ga1.jpg" alt="ga1" class="img-ga1" />
+          <div>
+            <h2>Thịt Gà Nướng Mật Ong</h2>
+            <p>
+              Thịt gà được ướp đậm đà với mật ong, nướng chín vàng óng, mềm
+              ngọt và thơm dịu hương mật ong quyện khói.
+            </p>
+            <p>Thời gian nấu: 45 phút.</p>
+          </div>
+        </button>
+      </a>
+
+      <button class="heart3"><i class="bi bi-heart-fill"></i></button>
+      <a href="goigaxephay.html">
+        <button class="menu3">
+          <img src="img/ga2.jpg" alt="ga2" class="img-ga2" />
+          <div>
+            <h2>Gỏi Gà Xé Phay</h2>
+            <p>
+              Món gỏi thanh mát với thịt gà xé, trộn cùng hành tây, rau răm,
+              chanh và ớt, tạo vị chua cay ngọt hài hòa.
+            </p>
+            <p>Thời gian nấu: 5 phút</p>
+          </div>
+        </button>
+      </a>
+    </main>
+
+    <aside class="rightside">
+      <h2>14:35</h2>
+      <button class="replay1">Xem lại</button>
+      <div class="time1">
+        <h2>11:10</h2>
+        <button class="replay1">Xem lại</button>
+      </div>
+      <div class="time2">
+        <h2>9:05</h2>
+        <button class="replay1">Xem lại</button>
+      </div>
+    </aside>
+  </body>
+</html>

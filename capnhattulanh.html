@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cook from fridge</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<style>
+.img-logo1 {
+  width: 70px;
+  height: 80px;
+}
+.leftside {
+  position: fixed;
+}
+.leftside h2 {
+  display: flex;
+  align-items: center;
+}
+.img-hoaqua {
+  position: fixed;
+  left: 0px;
+  bottom: 0px;
+}
+.update i, .like i, .history i, .recipe i, .setting i {
+  font-size: 40px;
+}
+.find {
+  margin-left: 10px;
+  background-color: white;
+  border: none;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  color: orange;
+}
+.find:hover { color: orange; transform: scale(1.1); }
+.update:hover, .like:hover, .history:hover, .recipe:hover, .setting:hover {
+  color: orange;
+  transform: scale(1.1);
+}
+.update, .like, .history, .recipe, .setting {
+  background-color: white;
+  border: none;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.leftside {
+  border-right: 5px solid rgb(206, 206, 206);
+  width: 310px;
+  height: 1000px;
+}
+.mainside {
+  position: fixed;
+  left: 400px;
+  width: 850px;
+  border-right: 5px solid rgb(206, 206, 206);
+  height: 1000px;
+}
+.menu1, .menu2, .menu3 {
+  display: flex;
+  width: 800px;
+  height: 200px;
+  cursor: pointer;
+  gap: 10px;
+}
+.menu1 h2, .menu2 h2, .menu3 h2,
+.menu1 p, .menu2 p, .menu3 p {
+  display: block;
+  text-align: left;
+}
+.menu1 p, .menu2 p, .menu3 p {
+  font-size: 17px;
+}
+.img-ga, .img-ga1, .img-ga2 {
+  width: 250px;
+}
+.heart1, .heart2, .heart3 {
+  position: fixed;
+  margin-left: 764px;
+  cursor: pointer;
+  margin-top: 172px;
+  border: none;
+  font-size: 20px;
+  transition: 0.3s;
+}
+.heart1:hover, .heart2:hover, .heart3:hover {
+  color: red;
+  transform: scale(1.1);
+}
+.rightside {
+  position: fixed;
+  left: 1270px;
+  top: 200px;
+}
+.add input {
+  font-size: 18px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.add {
+  position: fixed;
+  top: 400px;
+}
+.bt-add {
+  position: fixed;
+  top: 440px;
+  right: 85px;
+  background-color: orange;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+  height: 50px;
+  width: 180px;
+}
+.bt-add:hover {
+  background-color: #ff8c00;
+}
+#ingredientList {
+  margin-top: 0px;
+  background-color: #fff8f0;
+  border: 2px solid orange;
+  border-radius: 10px;
+  padding: 10px;
+  width: 300px;
+
+}
+.ingredient-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid #ddd;
+}
+.ingredient-item button {
+  
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+.ingredient-item button:hover {
+  color: orange;
+}
+/* ...các CSS khác... */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+.logout-btn {
+  position: fixed;
+  top: 20px;
+  right: 30px;
+  background-color: orange;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 1000;
+}
+
+.logout-btn:hover {
+  background-color: #ff8c00;
+  transform: scale(1.05);
+}
+
+</style>
+
+</style>
+</head>
+
+<body>
+<aside class="leftside">
+  <h2>
+    <img src="img/okthoi-removebg-preview.png" alt="logo" class="img-logo1" />Cook from fridge
+  </h2>
+  <a href="trangchu.html"><button class="find"><i class="bi bi-search"></i>Tìm kiếm</button><br /></a>
+  <button class="update"><i class="bi bi-dot"></i>Cập nhật tủ lạnh</button><br />
+  <button class="like"><i class="bi bi-dot"></i>Món ăn yêu thích</button>
+  <a href="lichsunauan.html"><button class="history"><i class="bi bi-dot"></i>Lịch sử nấu ăn</button></a>
+  <a href="congthuccanhan.html"><button class="recipe"><i class="bi bi-dot"></i>Công thức cá nhân</button></a>
+  <img src="img/z7114648543119_d768a35093afb721734be4922d68d79e.jpg" alt="hoaqua" class="img-hoaqua" />
+  <a href="caidattaikhoan.html"><button class="setting"><i class="bi bi-dot"></i>Cài đặt tài khoản</button></a>
+</aside>
+
+<main class="mainside">
+  <h2>Đề xuất món ăn</h2>
+  <button class="heart1"><i class="bi bi-heart-fill"></i></button>
+      <a href="garanglachanh.html">
+        <button class="menu1">
+          <img src="img/ga.jpg" alt="ga" class="img-ga" />
+          <div>
+            <h2>Gà Rang Lá Chanh</h2>
+            <p>
+              Món gà thơm lừng, thịt gà rang vàng giòn, hòa quyện hương lá
+              chanh đặc trưng tạo vị mặn mà và hấp dẫn.
+            </p>
+            <p>Thời gian nấu: 20 phút.</p>
+          </div>
+        </button>
+      </a>
+
+      <button class="heart2"><i class="bi bi-heart-fill"></i></button>
+      <a href="ganuongmatong.html">
+        <button class="menu2">
+          <img src="img/ga1.jpg" alt="ga1" class="img-ga1" />
+          <div>
+            <h2>Thịt Gà Nướng Mật Ong</h2>
+            <p>
+              Thịt gà được ướp đậm đà với mật ong, nướng chín vàng óng, mềm
+              ngọt và thơm dịu hương mật ong quyện khói.
+            </p>
+            <p>Thời gian nấu: 45 phút.</p>
+          </div>
+        </button>
+      </a>
+
+      <button class="heart3"><i class="bi bi-heart-fill"></i></button>
+      <a href="goigaxephay.html">
+        <button class="menu3">
+          <img src="img/ga2.jpg" alt="ga2" class="img-ga2" />
+          <div>
+            <h2>Gỏi Gà Xé Phay</h2>
+            <p>
+              Món gỏi thanh mát với thịt gà xé, trộn cùng hành tây, rau răm,
+              chanh và ớt, tạo vị chua cay ngọt hài hòa.
+            </p>
+            <p>Thời gian nấu: 5 phút</p>
+          </div>
+        </button>
+      </a>
+      
+  
+
+</main>
+
+<aside class="rightside">
+  
+    <button class="bt-add" onclick="addIngredient()">Thêm nguyên liệu</button>
+  </div>
+  <div id="ingredientList"></div>
+</aside>
+
+<script>
+let ingredients = JSON.parse(localStorage.getItem('ingredients')) || [];
+
+function saveIngredients() {
+  localStorage.setItem('ingredients', JSON.stringify(ingredients));
+}
+
+function renderIngredients() {
+  const list = document.getElementById('ingredientList');
+  list.innerHTML = "";
+  ingredients.forEach((item, index) => {
+    const div = document.createElement('div');
+    div.className = "ingredient-item";
+    div.innerHTML = `
+      <span>${item}</span>
+      <div>
+        <button onclick="editIngredient(${index})"><i class="bi bi-pencil-square"></i></button>
+        <button onclick="deleteIngredient(${index})"><i class="bi bi-trash"></i></button>
+      </div>
+    `;
+    list.appendChild(div);
+  });
+}
+
+function addIngredient() {
+  const input = document.getElementById('ingredientInput');
+  const value = input.value.trim();
+  if (value === "") {
+    alert("Vui lòng nhập tên nguyên liệu!");
+    return;
+  }
+  ingredients.push(value);
+  input.value = "";
+  saveIngredients();
+  renderIngredients();
+}
+
+function deleteIngredient(index) {
+  if (confirm("Xóa nguyên liệu này?")) {
+    ingredients.splice(index, 1);
+    saveIngredients();
+    renderIngredients();
+  }
+}
+
+function editIngredient(index) {
+  const newName = prompt("Chỉnh sửa tên nguyên liệu:", ingredients[index]);
+  if (newName !== null && newName.trim() !== "") {
+    ingredients[index] = newName.trim();
+    saveIngredients();
+    renderIngredients();
+  }
+}
+function logout() {
+  if (confirm("Bạn có chắc muốn đăng xuất không?")) {
+    // Xóa dữ liệu tài khoản (nếu bạn lưu trong localStorage)
+    localStorage.clear();
+    // Chuyển hướng về trang đăng nhập (thay 'dangnhap.html' bằng tên file thật)
+    window.location.href = "dangnhap.html";
+  }
+}
+
+
+renderIngredients();
+</script>
+</body>
+</html>

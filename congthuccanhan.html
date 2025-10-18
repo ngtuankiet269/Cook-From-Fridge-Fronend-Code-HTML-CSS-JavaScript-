@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cook From Fridge - Công thức cá nhân</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 275px;
+    background-color: #ffffff;
+    border-right: 5px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 10px;
+}
+
+.sidebar-header img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sidebar-header h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 30px;
+}
+
+.menu-item {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.menu-item::before {
+    content: "•";
+    margin-right: 10px;
+    font-size: 22px;
+    color: black;
+}
+
+.menu-item:hover {
+    color: #e86b13;
+}
+
+/* Hình ảnh dưới sidebar */
+.footer-img {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: 255px;
+}
+
+.footer-img img {
+    width: 270px;
+    height: 75px;
+}
+
+/* ===== MAIN ===== */
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+    gap: 10px;
+}
+
+.header img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+}
+
+/* ===== NỘI DUNG ===== */
+.content {
+    padding: 40px 80px;
+}
+
+.content h2 {
+    font-size: 26px;
+    color: #222;
+    margin-bottom: 25px;
+}
+
+/* Danh sách công thức */
+.recipe-list {
+    margin-bottom: 30px;
+}
+
+.recipe-item {
+    font-size: 20px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.recipe-item button {
+    background-color: #ddd;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    padding: 5px 12px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.recipe-item button:hover {
+    background-color: #ffc49f;
+}
+
+/* Form nhập */
+form label {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1.5px solid #888;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+form input:focus {
+    border-color: #ff6600;
+}
+
+/* Nút lưu hủy */
+.button-group {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-save {
+    background-color: #ff7f3f;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+.btn-cancel {
+    background-color: #ddd;
+    color: #333;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+.btn-save:hover {
+    background-color: #ff975e;
+}
+
+.btn-cancel:hover {
+    background-color: #ccc;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== SIDEBAR ===== -->
+<div class="sidebar">
+    <div>
+        <div class="sidebar-header">
+            <img src="img/logo.jpg" alt="Logo">
+            <h2>Cook from fridge</h2>
+        </div>
+
+        <div class="menu">
+            <a href="trangchu.html"><div class="menu-item">Tìm kiếm</div></a>
+            <a href="capnhattulanh.html"><div class="menu-item">Cập nhật tủ lạnh</div></a>
+            <div class="menu-item">Món ăn yêu thích</div>
+            <a href="lichsunauan.html"><div class="menu-item">Lịch sử nấu ăn</div></a>
+            <a href="congthuccanhan.html"><div class="menu-item">Công thức nấu ăn</div></a>
+            <a href="caidattaikhoan.html"><div class="menu-item">Cài đặt tài khoản</div></a>
+        </div>
+    </div>
+
+    <div class="footer-img">
+        <img src="img/raucu.jpg" alt="vegetables">
+    </div>
+</div>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="main">
+    <div class="header">
+        <img src="img/logo.jpg" alt="Logo nhỏ">
+        <h1>Cook from fridge</h1>
+    </div>
+
+    <div class="content">
+        <h2>Công thức cá nhân của tôi</h2>
+
+        <div class="recipe-list" id="recipeList">
+            <!-- Các công thức sẽ xuất hiện ở đây -->
+        </div>
+
+        <form id="recipeForm">
+            <label for="tenmon">Tên món</label>
+            <input type="text" id="tenmon" placeholder="Mô tả">
+
+            <label for="nguyenlieu">Nguyên liệu</label>
+            <input type="text" id="nguyenlieu" placeholder="Nguyên liệu">
+
+            <label for="buoc">Bước thực hiện</label>
+            <input type="text" id="buoc" placeholder="Bước thực hiện">
+
+            <div class="button-group">
+                <button type="button" class="btn-save" id="saveBtn">💾 Lưu công thức</button>
+                <button type="reset" class="btn-cancel">Hủy</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+let recipes = [
+    { ten: "Gà rang lá chanh", nguyenlieu: "Gà, lá chanh, muối, đường", buoc: "Chiên gà, trộn lá chanh" },
+    { ten: "Canh chua cá", nguyenlieu: "Cá, cà chua, thơm, me", buoc: "Nấu nước me, cho cá vào" },
+    { ten: "Bánh flan", nguyenlieu: "Trứng, sữa, đường", buoc: "Hấp cách thủy" }
+];
+
+let editingIndex = -1; // chỉ số công thức đang sửa
+
+function renderRecipes() {
+    const list = document.getElementById("recipeList");
+    list.innerHTML = "";
+    recipes.forEach((r, i) => {
+        const div = document.createElement("div");
+        div.className = "recipe-item";
+        div.innerHTML = `
+            ${i + 1}. ${r.ten}
+            <button onclick="editRecipe(${i})">✏️ Chỉnh sửa</button>
+            <button onclick="deleteRecipe(${i})">🗑️</button>
+        `;
+        list.appendChild(div);
+    });
+}
+
+function deleteRecipe(index) {
+    if (confirm("Bạn có chắc muốn xóa công thức này?")) {
+        recipes.splice(index, 1);
+        renderRecipes();
+    }
+}
+
+function editRecipe(index) {
+    editingIndex = index;
+    document.getElementById("tenmon").value = recipes[index].ten;
+    document.getElementById("nguyenlieu").value = recipes[index].nguyenlieu;
+    document.getElementById("buoc").value = recipes[index].buoc;
+}
+
+document.getElementById("saveBtn").addEventListener("click", () => {
+    const ten = document.getElementById("tenmon").value.trim();
+    const nguyenlieu = document.getElementById("nguyenlieu").value.trim();
+    const buoc = document.getElementById("buoc").value.trim();
+
+    if (!ten) return alert("Vui lòng nhập tên món!");
+
+    const newRecipe = { ten, nguyenlieu, buoc };
+
+    if (editingIndex >= 0) {
+        recipes[editingIndex] = newRecipe;
+        editingIndex = -1;
+    } else {
+        recipes.push(newRecipe);
+    }
+
+    document.getElementById("recipeForm").reset();
+    renderRecipes();
+});
+
+renderRecipes();
+</script>
+
+</body>
+</html>

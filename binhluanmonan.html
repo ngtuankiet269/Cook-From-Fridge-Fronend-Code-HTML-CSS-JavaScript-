@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cook from fridge</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Cambria, Arial;
+        background-color: rgba(245, 245, 245, 0.652);
+        height: 100vh;
+      }
+
+      .container {
+        display: flex;
+        height: 100vh;
+      }
+
+      /* Cột trái */
+      .left-side {
+        position: relative;
+        width: 20%;
+        background-color: white;
+        padding-left: 20px;
+        border-right: 5px solid #dddddd78;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-right: 20px;
+        white-space: nowrap;
+        margin-right: 70px;
+      }
+
+      .logo img {
+        width: 60px;
+        height: 60px;
+        border-radius: 100%;
+        object-fit: cover;
+      }
+
+      .menu {
+        margin-top: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        font-size: 18px;
+        margin-right: 70px;
+      }
+
+      .menu p {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        color: black;
+        font-weight: 500;
+        transition: transform 0.2s ease;
+      }
+
+      .menu p:hover {
+        transform: scale(1.1);
+        transition: 0.3s;
+        color: #ff6600;
+      }
+
+      .left-side img[alt="raucu"] {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        pointer-events: none;
+      }
+
+      /* Cột phải */
+      .right-side {
+        width: 80%;
+        background-color: white;
+        text-align: center;
+        padding-top: 30px;
+        font-size: larger;
+        align-items: center;
+      }
+
+      .right-commend h1 {
+        justify-content: center;
+        margin-top: 50px;
+        font-weight: bold;
+      }
+
+      .right-commend h3 {
+        display: flex;
+        margin-right: 800px;
+        margin-top: 20px;
+        font-weight: bold;
+      }
+
+      .star {
+        margin-right: 1000px;
+      }
+
+      .add-button1 {
+        margin-left: 900px;
+        width: 130px;
+        height: 50px;
+        border-radius: 10%;
+        color: white;
+        border-style: none;
+        font-size: large;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .add-button1:hover {
+        transform: scale(1.1);
+        background-color: #e65c00;
+      }
+
+      .right-commend h4 {
+        display: flex;
+        margin-right: 800px;
+        padding-top: 30px;
+        padding-bottom: 25px;
+        font-size: 110%;
+      }
+
+      .input-box {
+        margin-right: 900px;
+      }
+
+      .input-box input {
+        position: relative;
+        width: 500px;
+        padding: 5px 10px;
+        font-size: 16px;
+      }
+
+      .input-box .add-button2 {
+        position: absolute;
+        right: 670px;
+        top: 325px;
+      }
+
+      .add-button2 {
+        color: white;
+        border-radius: 10%;
+        border-style: none;
+        width: 50px;
+        height: 30px;
+        cursor: pointer;
+        background-color: #ff6600;
+        transition: 0.3s;
+      }
+
+      .add-button2:hover {
+        transform: scale(1.1);
+        background-color: #e65c00;
+      }
+
+      .commend {
+        display: flex;
+        gap: 10px;
+        flex-direction: column;
+        margin-right: 900px;
+        margin-top: 40px;
+      }
+
+      .commend h5 {
+        font-weight: normal;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Cột trái -->
+      <aside class="left-side">
+        <div class="logo">
+          <img src="img/logo.jpg" alt="logo" />
+          <h2>Cook from fridge</h2>
+        </div>
+        <nav class="menu">
+          <p><i class="bi bi-search"></i> Tìm kiếm</p>
+          <p class="active">
+            <i class="bi bi-record-fill" style="color: black"></i> Cập nhật tủ lạnh
+          </p>
+          <p><i class="bi bi-record-fill" style="color: black"></i> Món ăn yêu thích</p>
+          <p><i class="bi bi-record-fill" style="color: black"></i> Lịch sử nấu ăn</p>
+          <p><i class="bi bi-record-fill" style="color: black"></i> Công thức nấu ăn</p>
+          <p><i class="bi bi-record-fill" style="color: black"></i> Cài đặt tài khoản</p>
+        </nav>
+        <img src="img/raucu.jpg" alt="raucu" />
+      </aside>
+
+      <!-- Cột phải -->
+      <aside class="right-side">
+        <div class="right-commend">
+          <button style="background-color: #ff6600" class="add-button1">Đăng xuất</button>
+          <h1>Đánh giá & bình luận</h1>
+          <h3>Đánh giá công thức này:</h3>
+          <div class="star">
+            <i class="bi bi-star-fill" style="color: gold"></i>
+            <i class="bi bi-star-fill" style="color: gold"></i>
+            <i class="bi bi-star-fill" style="color: gold"></i>
+            <i class="bi bi-star-fill" style="color: gold"></i>
+            <i class="bi bi-star"></i>
+          </div>
+
+          <h4>Nhập bình luận của bạn ở đây:</h4>
+          <div class="input-box">
+            <input type="text" />
+            <button class="add-button2">Gửi</button>
+          </div>
+
+          <div class="commend">
+            <p>
+              Nguyễn Thị Ngọc Linh
+              <i class="bi bi-star-fill" style="color: gold"></i>
+              <i class="bi bi-star-fill" style="color: gold"></i>
+              <i class="bi bi-star-fill" style="color: gold"></i>
+              <i class="bi bi-star-fill" style="color: gold"></i>
+              <i class="bi bi-star"></i>
+            </p>
+            <h5>Món ngon dễ làm, vị vừa miệng!</h5>
+
+            <p>
+              Hoàng Thái Dương
+              <i class="bi bi-star-fill" style="color: gold"></i>
+              <i class="bi bi-star-fill" style="color: gold"></i>
+              <i class="bi bi-star-fill" style="color: gold"></i>
+              <i class="bi bi-star-fill" style="color: gold"></i>
+              <i class="bi bi-star-fill" style="color: gold"></i>
+            </p>
+            <h5>Rất ngon, hướng dẫn chi tiết.</h5>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
